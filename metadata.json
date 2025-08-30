@@ -1,0 +1,5 @@
+{
+  "name": "AgriCare AI",
+  "description": "An AI-powered agriculture assistant that analyzes uploaded plant images to detect diseases, suggest treatments, and provide preventive measures to help farmers protect their crops.",
+  "requestFramePermissions": []
+}
